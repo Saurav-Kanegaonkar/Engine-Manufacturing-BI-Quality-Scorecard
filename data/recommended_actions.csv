@@ -1,0 +1,221 @@
+action_id,entity_id,action_type,effort_hours,expected_lift_pct,status
+ACT0001,PLA021,monitor,42,19.8,Proposed
+ACT0002,PLA028,monitor,26,8.5,Complete
+ACT0003,PLA022,monitor,23,18.0,Ready
+ACT0004,PLA017,escalate,32,18.5,Ready
+ACT0005,PLA003,escalate,32,13.9,In Review
+ACT0006,PLA031,monitor,35,7.8,Proposed
+ACT0007,PLA017,prioritize,22,11.1,In Review
+ACT0008,PLA025,escalate,39,19.2,Proposed
+ACT0009,PLA006,escalate,16,13.9,Ready
+ACT0010,PLA003,document,19,7.2,Proposed
+ACT0011,PLA005,prioritize,24,5.1,Ready
+ACT0012,PLA034,validate,14,8.5,Proposed
+ACT0013,PLA020,validate,3,11.6,Complete
+ACT0014,PLA021,validate,25,2.9,Complete
+ACT0015,PLA031,document,37,8.0,Complete
+ACT0016,PLA008,prioritize,5,16.8,Ready
+ACT0017,PLA013,automate,2,19.4,Complete
+ACT0018,PLA024,monitor,12,16.7,In Review
+ACT0019,PLA020,escalate,25,3.0,In Review
+ACT0020,PLA021,escalate,37,19.2,Ready
+ACT0021,PLA006,automate,39,5.1,Proposed
+ACT0022,PLA019,automate,40,10.9,Proposed
+ACT0023,PLA024,document,44,11.8,Ready
+ACT0024,PLA029,automate,43,9.5,Ready
+ACT0025,PLA010,document,4,12.2,Ready
+ACT0026,PLA016,prioritize,25,5.3,Proposed
+ACT0027,PLA028,automate,32,15.9,Proposed
+ACT0028,PLA032,validate,42,20.6,Ready
+ACT0029,PLA017,automate,29,20.9,Proposed
+ACT0030,PLA020,automate,33,20.7,In Review
+ACT0031,PLA017,prioritize,28,9.8,Proposed
+ACT0032,PLA005,monitor,5,3.4,Proposed
+ACT0033,PLA036,monitor,41,14.1,Proposed
+ACT0034,PLA002,document,28,10.5,Ready
+ACT0035,PLA002,escalate,34,2.7,Ready
+ACT0036,PLA022,prioritize,8,15.0,Ready
+ACT0037,PLA026,document,22,12.9,Complete
+ACT0038,PLA028,prioritize,25,10.7,Complete
+ACT0039,PLA029,monitor,28,13.4,Proposed
+ACT0040,PLA031,automate,28,4.0,Proposed
+ACT0041,PLA008,prioritize,43,7.4,Ready
+ACT0042,PLA015,validate,11,19.9,Complete
+ACT0043,PLA029,validate,23,16.4,Proposed
+ACT0044,PLA023,escalate,2,3.5,Ready
+ACT0045,PLA011,document,6,19.6,Complete
+ACT0046,PLA016,monitor,20,4.4,Complete
+ACT0047,PLA035,automate,3,5.7,Proposed
+ACT0048,PLA027,escalate,22,9.6,In Review
+ACT0049,PLA005,validate,24,15.6,Complete
+ACT0050,PLA011,escalate,25,14.3,Complete
+ACT0051,PLA017,document,19,13.9,Ready
+ACT0052,PLA009,prioritize,3,16.2,Proposed
+ACT0053,PLA017,automate,42,3.2,Complete
+ACT0054,PLA022,prioritize,31,23.2,Ready
+ACT0055,PLA007,automate,3,20.9,Proposed
+ACT0056,PLA027,prioritize,42,21.7,Ready
+ACT0057,PLA021,monitor,42,20.1,Ready
+ACT0058,PLA034,validate,40,17.2,Proposed
+ACT0059,PLA006,validate,32,19.6,Complete
+ACT0060,PLA009,validate,37,5.0,Ready
+ACT0061,PLA017,validate,26,9.2,Ready
+ACT0062,PLA007,escalate,3,23.6,Ready
+ACT0063,PLA007,monitor,21,6.9,In Review
+ACT0064,PLA013,escalate,28,7.2,Ready
+ACT0065,PLA022,prioritize,25,21.8,Proposed
+ACT0066,PLA025,document,40,19.4,Complete
+ACT0067,PLA031,escalate,34,4.2,Ready
+ACT0068,PLA009,validate,13,18.1,Proposed
+ACT0069,PLA036,prioritize,17,9.0,In Review
+ACT0070,PLA028,validate,12,18.1,Ready
+ACT0071,PLA029,document,26,17.5,Ready
+ACT0072,PLA027,escalate,13,11.7,Proposed
+ACT0073,PLA006,prioritize,7,5.0,In Review
+ACT0074,PLA030,document,11,19.9,In Review
+ACT0075,PLA029,document,31,7.3,Complete
+ACT0076,PLA034,monitor,28,19.8,Complete
+ACT0077,PLA032,monitor,25,17.8,Proposed
+ACT0078,PLA029,monitor,24,3.7,Proposed
+ACT0079,PLA013,escalate,5,11.6,Proposed
+ACT0080,PLA014,validate,38,2.9,Proposed
+ACT0081,PLA015,automate,18,23.3,In Review
+ACT0082,PLA010,prioritize,39,8.3,Complete
+ACT0083,PLA015,monitor,16,18.4,Proposed
+ACT0084,PLA022,monitor,40,12.5,Proposed
+ACT0085,PLA003,automate,32,5.8,Complete
+ACT0086,PLA020,validate,18,8.6,Complete
+ACT0087,PLA029,validate,22,4.5,Ready
+ACT0088,PLA002,automate,28,19.5,In Review
+ACT0089,PLA034,monitor,18,12.2,Proposed
+ACT0090,PLA019,document,11,19.7,Complete
+ACT0091,PLA006,document,25,14.3,Proposed
+ACT0092,PLA015,document,12,23.9,Complete
+ACT0093,PLA004,document,15,19.3,In Review
+ACT0094,PLA010,automate,40,12.8,Ready
+ACT0095,PLA026,validate,37,23.2,In Review
+ACT0096,PLA027,escalate,9,7.0,Complete
+ACT0097,PLA026,document,21,10.3,Complete
+ACT0098,PLA020,validate,13,21.0,Proposed
+ACT0099,PLA006,escalate,36,19.6,In Review
+ACT0100,PLA003,monitor,8,22.9,Ready
+ACT0101,PLA020,monitor,34,6.2,In Review
+ACT0102,PLA019,document,40,8.3,Proposed
+ACT0103,PLA006,document,33,19.1,Proposed
+ACT0104,PLA031,prioritize,32,23.4,Proposed
+ACT0105,PLA002,document,8,18.0,In Review
+ACT0106,PLA030,prioritize,34,23.2,Ready
+ACT0107,PLA026,validate,6,14.0,Complete
+ACT0108,PLA009,automate,5,8.8,Complete
+ACT0109,PLA009,monitor,27,6.2,Proposed
+ACT0110,PLA012,validate,15,21.5,Complete
+ACT0111,PLA005,monitor,28,23.7,Proposed
+ACT0112,PLA004,prioritize,11,23.7,Ready
+ACT0113,PLA002,monitor,40,23.7,In Review
+ACT0114,PLA013,automate,36,3.2,Ready
+ACT0115,PLA016,monitor,8,17.8,Ready
+ACT0116,PLA013,escalate,43,6.6,Complete
+ACT0117,PLA014,automate,17,22.8,Proposed
+ACT0118,PLA019,monitor,20,11.0,Ready
+ACT0119,PLA008,escalate,17,20.3,Complete
+ACT0120,PLA031,prioritize,34,12.7,In Review
+ACT0121,PLA005,automate,30,19.5,In Review
+ACT0122,PLA030,document,38,8.8,In Review
+ACT0123,PLA019,escalate,42,2.3,In Review
+ACT0124,PLA003,escalate,34,15.9,Proposed
+ACT0125,PLA008,validate,7,18.5,Ready
+ACT0126,PLA009,automate,22,14.0,Complete
+ACT0127,PLA020,validate,12,14.1,Complete
+ACT0128,PLA007,validate,41,19.4,Complete
+ACT0129,PLA009,prioritize,7,7.8,Complete
+ACT0130,PLA027,automate,24,5.4,Complete
+ACT0131,PLA017,validate,30,21.5,Complete
+ACT0132,PLA013,escalate,7,20.8,In Review
+ACT0133,PLA033,monitor,8,9.2,Ready
+ACT0134,PLA011,automate,37,13.7,Proposed
+ACT0135,PLA006,monitor,12,16.9,Proposed
+ACT0136,PLA015,document,10,22.1,Proposed
+ACT0137,PLA003,monitor,36,19.8,Ready
+ACT0138,PLA025,prioritize,37,16.7,Complete
+ACT0139,PLA032,escalate,29,15.5,Complete
+ACT0140,PLA036,monitor,4,17.2,Proposed
+ACT0141,PLA026,escalate,5,18.4,Ready
+ACT0142,PLA027,document,42,11.6,Ready
+ACT0143,PLA022,monitor,24,10.0,In Review
+ACT0144,PLA005,monitor,22,23.5,In Review
+ACT0145,PLA022,monitor,12,15.1,Ready
+ACT0146,PLA024,document,43,8.0,Complete
+ACT0147,PLA034,prioritize,5,11.2,Ready
+ACT0148,PLA025,automate,36,15.3,Proposed
+ACT0149,PLA024,validate,6,20.6,Ready
+ACT0150,PLA016,document,24,18.3,Ready
+ACT0151,PLA027,monitor,17,19.2,In Review
+ACT0152,PLA035,document,27,12.3,Ready
+ACT0153,PLA009,monitor,21,12.7,Complete
+ACT0154,PLA015,validate,35,17.8,In Review
+ACT0155,PLA028,document,28,16.2,Proposed
+ACT0156,PLA031,monitor,27,14.9,Complete
+ACT0157,PLA008,monitor,36,7.5,Proposed
+ACT0158,PLA025,escalate,24,7.9,Complete
+ACT0159,PLA007,document,16,15.2,Proposed
+ACT0160,PLA028,monitor,43,8.1,Proposed
+ACT0161,PLA032,escalate,36,15.3,In Review
+ACT0162,PLA031,document,27,11.2,Ready
+ACT0163,PLA020,document,26,2.1,Ready
+ACT0164,PLA029,document,26,21.0,Proposed
+ACT0165,PLA021,escalate,4,22.8,Complete
+ACT0166,PLA002,validate,29,10.6,Complete
+ACT0167,PLA024,escalate,37,12.9,Ready
+ACT0168,PLA014,escalate,17,14.3,Proposed
+ACT0169,PLA021,escalate,9,11.6,Complete
+ACT0170,PLA024,monitor,36,3.3,Complete
+ACT0171,PLA018,monitor,13,21.2,Ready
+ACT0172,PLA021,validate,35,10.8,Proposed
+ACT0173,PLA005,prioritize,15,11.2,Ready
+ACT0174,PLA036,document,19,14.6,Ready
+ACT0175,PLA001,document,35,18.4,Ready
+ACT0176,PLA036,escalate,20,10.9,In Review
+ACT0177,PLA014,automate,15,12.4,Complete
+ACT0178,PLA025,monitor,44,14.0,Ready
+ACT0179,PLA022,monitor,37,17.1,Ready
+ACT0180,PLA014,prioritize,8,7.8,Complete
+ACT0181,PLA004,document,14,9.5,Proposed
+ACT0182,PLA028,document,27,6.2,Proposed
+ACT0183,PLA010,document,39,21.2,Ready
+ACT0184,PLA003,escalate,31,9.4,In Review
+ACT0185,PLA019,validate,32,12.3,Proposed
+ACT0186,PLA024,automate,20,7.7,In Review
+ACT0187,PLA009,validate,8,9.4,In Review
+ACT0188,PLA017,validate,25,17.9,Complete
+ACT0189,PLA030,document,36,20.3,In Review
+ACT0190,PLA013,automate,29,18.2,In Review
+ACT0191,PLA008,escalate,4,10.1,Ready
+ACT0192,PLA034,monitor,17,15.2,Ready
+ACT0193,PLA036,automate,30,6.9,Proposed
+ACT0194,PLA031,validate,16,15.6,Proposed
+ACT0195,PLA020,monitor,10,17.3,Ready
+ACT0196,PLA024,prioritize,6,7.3,Proposed
+ACT0197,PLA002,escalate,6,8.4,In Review
+ACT0198,PLA014,validate,9,7.3,Ready
+ACT0199,PLA003,validate,4,12.1,In Review
+ACT0200,PLA021,escalate,13,8.2,Ready
+ACT0201,PLA007,prioritize,29,22.2,Complete
+ACT0202,PLA031,prioritize,31,22.9,In Review
+ACT0203,PLA022,automate,36,5.4,Complete
+ACT0204,PLA017,validate,10,6.9,Complete
+ACT0205,PLA026,validate,14,18.9,Proposed
+ACT0206,PLA005,monitor,18,4.1,Complete
+ACT0207,PLA030,prioritize,30,23.1,Complete
+ACT0208,PLA016,automate,35,6.8,Proposed
+ACT0209,PLA011,escalate,40,3.4,In Review
+ACT0210,PLA012,document,24,17.0,Complete
+ACT0211,PLA018,monitor,27,7.5,Ready
+ACT0212,PLA025,escalate,39,15.2,Complete
+ACT0213,PLA034,validate,15,22.5,Ready
+ACT0214,PLA026,monitor,40,4.6,Proposed
+ACT0215,PLA011,escalate,4,5.2,In Review
+ACT0216,PLA021,escalate,4,18.5,Ready
+ACT0217,PLA015,validate,35,22.8,Proposed
+ACT0218,PLA033,escalate,33,20.8,Ready
+ACT0219,PLA005,automate,7,9.7,Complete
+ACT0220,PLA021,validate,8,7.0,Ready
